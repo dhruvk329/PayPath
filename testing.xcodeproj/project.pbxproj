@@ -1,0 +1,922 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EA2AD2E42E02A1A4007FD3C7 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = EA2AD2E32E02A1A4007FD3C7 /* FirebaseAuth */; };
+		EA2AD2E62E02A1A4007FD3C7 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = EA2AD2E52E02A1A4007FD3C7 /* FirebaseCore */; };
+		EA2AD2E82E02A1A4007FD3C7 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = EA2AD2E72E02A1A4007FD3C7 /* FirebaseFirestore */; };
+		EA2B429A2E02B22E00804659 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = EA2B42992E02B22E00804659 /* GoogleService-Info.plist */; };
+		EA4432602E2AE1C500BD09AB /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = EA44325F2E2AE1C500BD09AB /* RealityKitContent */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EA2AD2A32E028FDA007FD3C7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA2AD28C2E028FD8007FD3C7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA2AD2932E028FD8007FD3C7;
+			remoteInfo = testing;
+		};
+		EA2AD2AD2E028FDA007FD3C7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA2AD28C2E028FD8007FD3C7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA2AD2932E028FD8007FD3C7;
+			remoteInfo = testing;
+		};
+		EA44326D2E2AE1C600BD09AB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EA2AD28C2E028FD8007FD3C7 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA44325A2E2AE1C400BD09AB;
+			remoteInfo = PayPath;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		EA2AD2942E028FD8007FD3C7 /* testing.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = testing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA2AD2A22E028FDA007FD3C7 /* testingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = testingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA2AD2AC2E028FDA007FD3C7 /* testingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = testingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA2B42992E02B22E00804659 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		EA44325B2E2AE1C400BD09AB /* PayPath.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PayPath.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA44325E2E2AE1C500BD09AB /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
+		EA44326C2E2AE1C600BD09AB /* PayPathTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PayPathTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		EA4432762E2AE1C600BD09AB /* Exceptions for "PayPath" folder in "PayPath" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = EA44325A2E2AE1C400BD09AB /* PayPath */;
+		};
+		EAA4E3062E07342800E35BCB /* Exceptions for "testing" folder in "testing" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = EA2AD2932E028FD8007FD3C7 /* testing */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EA2AD2962E028FD8007FD3C7 /* testing */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				EAA4E3062E07342800E35BCB /* Exceptions for "testing" folder in "testing" target */,
+			);
+			path = testing;
+			sourceTree = "<group>";
+		};
+		EA2AD2A52E028FDA007FD3C7 /* testingTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = testingTests;
+			sourceTree = "<group>";
+		};
+		EA2AD2AF2E028FDA007FD3C7 /* testingUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = testingUITests;
+			sourceTree = "<group>";
+		};
+		EA44325C2E2AE1C400BD09AB /* PayPath */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				EA4432762E2AE1C600BD09AB /* Exceptions for "PayPath" folder in "PayPath" target */,
+			);
+			path = PayPath;
+			sourceTree = "<group>";
+		};
+		EA44326F2E2AE1C600BD09AB /* PayPathTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PayPathTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EA2AD2912E028FD8007FD3C7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA2AD2E62E02A1A4007FD3C7 /* FirebaseCore in Frameworks */,
+				EA2AD2E42E02A1A4007FD3C7 /* FirebaseAuth in Frameworks */,
+				EA2AD2E82E02A1A4007FD3C7 /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA2AD29F2E028FDA007FD3C7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA2AD2A92E028FDA007FD3C7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA4432582E2AE1C400BD09AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA4432602E2AE1C500BD09AB /* RealityKitContent in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA4432692E2AE1C600BD09AB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EA2AD28B2E028FD8007FD3C7 = {
+			isa = PBXGroup;
+			children = (
+				EA2AD2962E028FD8007FD3C7 /* testing */,
+				EA2AD2A52E028FDA007FD3C7 /* testingTests */,
+				EA2AD2AF2E028FDA007FD3C7 /* testingUITests */,
+				EA44325C2E2AE1C400BD09AB /* PayPath */,
+				EA44325D2E2AE1C500BD09AB /* Packages */,
+				EA44326F2E2AE1C600BD09AB /* PayPathTests */,
+				EA2AD2952E028FD8007FD3C7 /* Products */,
+				EA2B42992E02B22E00804659 /* GoogleService-Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		EA2AD2952E028FD8007FD3C7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EA2AD2942E028FD8007FD3C7 /* testing.app */,
+				EA2AD2A22E028FDA007FD3C7 /* testingTests.xctest */,
+				EA2AD2AC2E028FDA007FD3C7 /* testingUITests.xctest */,
+				EA44325B2E2AE1C400BD09AB /* PayPath.app */,
+				EA44326C2E2AE1C600BD09AB /* PayPathTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EA44325D2E2AE1C500BD09AB /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				EA44325E2E2AE1C500BD09AB /* RealityKitContent */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EA2AD2932E028FD8007FD3C7 /* testing */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA2AD2B62E028FDA007FD3C7 /* Build configuration list for PBXNativeTarget "testing" */;
+			buildPhases = (
+				EA2AD2902E028FD8007FD3C7 /* Sources */,
+				EA2AD2912E028FD8007FD3C7 /* Frameworks */,
+				EA2AD2922E028FD8007FD3C7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EA2AD2962E028FD8007FD3C7 /* testing */,
+			);
+			name = testing;
+			packageProductDependencies = (
+				EA2AD2E32E02A1A4007FD3C7 /* FirebaseAuth */,
+				EA2AD2E52E02A1A4007FD3C7 /* FirebaseCore */,
+				EA2AD2E72E02A1A4007FD3C7 /* FirebaseFirestore */,
+			);
+			productName = testing;
+			productReference = EA2AD2942E028FD8007FD3C7 /* testing.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EA2AD2A12E028FDA007FD3C7 /* testingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA2AD2B92E028FDA007FD3C7 /* Build configuration list for PBXNativeTarget "testingTests" */;
+			buildPhases = (
+				EA2AD29E2E028FDA007FD3C7 /* Sources */,
+				EA2AD29F2E028FDA007FD3C7 /* Frameworks */,
+				EA2AD2A02E028FDA007FD3C7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA2AD2A42E028FDA007FD3C7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EA2AD2A52E028FDA007FD3C7 /* testingTests */,
+			);
+			name = testingTests;
+			packageProductDependencies = (
+			);
+			productName = testingTests;
+			productReference = EA2AD2A22E028FDA007FD3C7 /* testingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EA2AD2AB2E028FDA007FD3C7 /* testingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA2AD2BC2E028FDA007FD3C7 /* Build configuration list for PBXNativeTarget "testingUITests" */;
+			buildPhases = (
+				EA2AD2A82E028FDA007FD3C7 /* Sources */,
+				EA2AD2A92E028FDA007FD3C7 /* Frameworks */,
+				EA2AD2AA2E028FDA007FD3C7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA2AD2AE2E028FDA007FD3C7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EA2AD2AF2E028FDA007FD3C7 /* testingUITests */,
+			);
+			name = testingUITests;
+			packageProductDependencies = (
+			);
+			productName = testingUITests;
+			productReference = EA2AD2AC2E028FDA007FD3C7 /* testingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		EA44325A2E2AE1C400BD09AB /* PayPath */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA4432772E2AE1C600BD09AB /* Build configuration list for PBXNativeTarget "PayPath" */;
+			buildPhases = (
+				EA4432572E2AE1C400BD09AB /* Sources */,
+				EA4432582E2AE1C400BD09AB /* Frameworks */,
+				EA4432592E2AE1C400BD09AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EA44325C2E2AE1C400BD09AB /* PayPath */,
+			);
+			name = PayPath;
+			packageProductDependencies = (
+				EA44325F2E2AE1C500BD09AB /* RealityKitContent */,
+			);
+			productName = PayPath;
+			productReference = EA44325B2E2AE1C400BD09AB /* PayPath.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EA44326B2E2AE1C600BD09AB /* PayPathTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA4432782E2AE1C600BD09AB /* Build configuration list for PBXNativeTarget "PayPathTests" */;
+			buildPhases = (
+				EA4432682E2AE1C600BD09AB /* Sources */,
+				EA4432692E2AE1C600BD09AB /* Frameworks */,
+				EA44326A2E2AE1C600BD09AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA44326E2E2AE1C600BD09AB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EA44326F2E2AE1C600BD09AB /* PayPathTests */,
+			);
+			name = PayPathTests;
+			packageProductDependencies = (
+			);
+			productName = PayPathTests;
+			productReference = EA44326C2E2AE1C600BD09AB /* PayPathTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EA2AD28C2E028FD8007FD3C7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					EA2AD2932E028FD8007FD3C7 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					EA2AD2A12E028FDA007FD3C7 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = EA2AD2932E028FD8007FD3C7;
+					};
+					EA2AD2AB2E028FDA007FD3C7 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = EA2AD2932E028FD8007FD3C7;
+					};
+					EA44325A2E2AE1C400BD09AB = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					EA44326B2E2AE1C600BD09AB = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = EA44325A2E2AE1C400BD09AB;
+					};
+				};
+			};
+			buildConfigurationList = EA2AD28F2E028FD8007FD3C7 /* Build configuration list for PBXProject "testing" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EA2AD28B2E028FD8007FD3C7;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EA2AD2E22E02A1A3007FD3C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EA2AD2952E028FD8007FD3C7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EA2AD2932E028FD8007FD3C7 /* testing */,
+				EA2AD2A12E028FDA007FD3C7 /* testingTests */,
+				EA2AD2AB2E028FDA007FD3C7 /* testingUITests */,
+				EA44325A2E2AE1C400BD09AB /* PayPath */,
+				EA44326B2E2AE1C600BD09AB /* PayPathTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EA2AD2922E028FD8007FD3C7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA2B429A2E02B22E00804659 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA2AD2A02E028FDA007FD3C7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA2AD2AA2E028FDA007FD3C7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA4432592E2AE1C400BD09AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA44326A2E2AE1C600BD09AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EA2AD2902E028FD8007FD3C7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA2AD29E2E028FDA007FD3C7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA2AD2A82E028FDA007FD3C7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA4432572E2AE1C400BD09AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA4432682E2AE1C600BD09AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EA2AD2A42E028FDA007FD3C7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EA2AD2932E028FD8007FD3C7 /* testing */;
+			targetProxy = EA2AD2A32E028FDA007FD3C7 /* PBXContainerItemProxy */;
+		};
+		EA2AD2AE2E028FDA007FD3C7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EA2AD2932E028FD8007FD3C7 /* testing */;
+			targetProxy = EA2AD2AD2E028FDA007FD3C7 /* PBXContainerItemProxy */;
+		};
+		EA44326E2E2AE1C600BD09AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EA44325A2E2AE1C400BD09AB /* PayPath */;
+			targetProxy = EA44326D2E2AE1C600BD09AB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EA2AD2B42E028FDA007FD3C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = "/Users/vanshchawla/Downloads/loginsignup-main 3/testing/testing/Info.plist";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EA2AD2B52E028FDA007FD3C7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = "/Users/vanshchawla/Downloads/loginsignup-main 3/testing/testing/Info.plist";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		EA2AD2B72E028FDA007FD3C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = testing/testing.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6FTA95X8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = testing/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vanshchawla22.PayPath;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		EA2AD2B82E028FDA007FD3C7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = testing/testing.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6FTA95X8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = testing/Info.plist;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vanshchawla22.PayPath;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		EA2AD2BA2E028FDA007FD3C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vansh.testingTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/testing.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/testing";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		EA2AD2BB2E028FDA007FD3C7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vansh.testingTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/testing.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/testing";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		EA2AD2BD2E028FDA007FD3C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vansh.testingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = testing;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		EA2AD2BE2E028FDA007FD3C7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = vansh.testingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TEST_TARGET_NAME = testing;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		EA4432722E2AE1C600BD09AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6FTA95X8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vanshchawla21.PayPath.PayPath;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		EA4432732E2AE1C600BD09AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6FTA95X8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vanshchawla21.PayPath.PayPath;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		EA4432742E2AE1C600BD09AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6FTA95X8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vanshchawla21.PayPath.PayPathTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PayPath.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PayPath";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		EA4432752E2AE1C600BD09AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HY6FTA95X8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vanshchawla21.PayPath.PayPathTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PayPath.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PayPath";
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EA2AD28F2E028FD8007FD3C7 /* Build configuration list for PBXProject "testing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA2AD2B42E028FDA007FD3C7 /* Debug */,
+				EA2AD2B52E028FDA007FD3C7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA2AD2B62E028FDA007FD3C7 /* Build configuration list for PBXNativeTarget "testing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA2AD2B72E028FDA007FD3C7 /* Debug */,
+				EA2AD2B82E028FDA007FD3C7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA2AD2B92E028FDA007FD3C7 /* Build configuration list for PBXNativeTarget "testingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA2AD2BA2E028FDA007FD3C7 /* Debug */,
+				EA2AD2BB2E028FDA007FD3C7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA2AD2BC2E028FDA007FD3C7 /* Build configuration list for PBXNativeTarget "testingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA2AD2BD2E028FDA007FD3C7 /* Debug */,
+				EA2AD2BE2E028FDA007FD3C7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA4432772E2AE1C600BD09AB /* Build configuration list for PBXNativeTarget "PayPath" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA4432722E2AE1C600BD09AB /* Debug */,
+				EA4432732E2AE1C600BD09AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA4432782E2AE1C600BD09AB /* Build configuration list for PBXNativeTarget "PayPathTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA4432742E2AE1C600BD09AB /* Debug */,
+				EA4432752E2AE1C600BD09AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		EA2AD2E22E02A1A3007FD3C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.14.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EA2AD2E32E02A1A4007FD3C7 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA2AD2E22E02A1A3007FD3C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		EA2AD2E52E02A1A4007FD3C7 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA2AD2E22E02A1A3007FD3C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		EA2AD2E72E02A1A4007FD3C7 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA2AD2E22E02A1A3007FD3C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		EA44325F2E2AE1C500BD09AB /* RealityKitContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RealityKitContent;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = EA2AD28C2E028FD8007FD3C7 /* Project object */;
+}
