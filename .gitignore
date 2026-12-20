@@ -1,0 +1,6 @@
+GoogleService-Info.plist
+*.cer
+*.p12
+*.mobileprovision
+xcuserdata/
+.DS_Store
