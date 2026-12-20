@@ -7,6 +7,7 @@ struct LoansListView: View {
     @State private var showingReportAlert = false
     @State private var reportMessage = ""
     @State private var animateElements = false
+    @State private var showingPlanner = false
     
     private var backgroundGradient: LinearGradient {
         if colorScheme == .dark {
@@ -68,6 +69,14 @@ struct LoansListView: View {
             .navigationTitle("Your Loans")
             .toolbar {
                 if !userDataManager.loans.isEmpty {
+                    ToolbarItem(placement: .navigationBarLeading) {
+                        Button {
+                            showingPlanner = true
+                        } label: {
+                            Label("AI Planner", systemImage: "sparkles")
+                        }
+                        .foregroundColor(.purple)
+                    }
                     ToolbarItem(placement: .navigationBarTrailing) {
                         Button("Generate Report") {
                             generateLoanReport()
@@ -81,6 +90,10 @@ struct LoansListView: View {
                 if isGeneratingReport {
                     reportGeneratingOverlay
                 }
+            }
+            .sheet(isPresented: $showingPlanner) {
+                PayoffPlannerView()
+                    .environmentObject(userDataManager)
             }
             .alert("Report Generation", isPresented: $showingReportAlert) {
                 Button("OK") { }

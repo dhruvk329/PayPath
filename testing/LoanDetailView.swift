@@ -4,9 +4,7 @@ import Charts
 struct LoanDetailView: View {
     let loan: LoanData
     @Environment(\.dismiss) private var dismiss
-    @State private var showingAIStrategy = false
-    @State private var aiStrategy = ""
-    @State private var isLoadingStrategy = false
+    @State private var showingPlanner = false
     @EnvironmentObject var authViewModel: AuthViewModel
     @EnvironmentObject var userDataManager: UserDataManager
     
@@ -19,8 +17,7 @@ struct LoanDetailView: View {
                     
                     // Interactive Pie Chart
                     LoanPieChartView(loan: loan) {
-                        showingAIStrategy = true
-                        generateAIStrategy()
+                        showingPlanner = true
                     }
                     
                     // Loan Details
@@ -28,14 +25,6 @@ struct LoanDetailView: View {
                     
                     // Payment History Section
                     PaymentHistorySection(loan: loan)
-                    
-                    // AI Strategy Section
-                    if showingAIStrategy {
-                        AIStrategySection(
-                            strategy: aiStrategy,
-                            isLoading: isLoadingStrategy
-                        )
-                    }
                 }
                 .padding()
             }
@@ -48,16 +37,10 @@ struct LoanDetailView: View {
                     }
                 }
             }
-        }
-    }
-    
-    private func generateAIStrategy() {
-        isLoadingStrategy = true
-        
-        // Simulate AI processing (replace with actual AI API call)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) {
-            aiStrategy = generateLoanStrategy(for: loan, userDataManager: userDataManager)
-            isLoadingStrategy = false
+            .sheet(isPresented: $showingPlanner) {
+                PayoffPlannerView(focusLoanID: loan.id)
+                    .environmentObject(userDataManager)
+            }
         }
     }
 }
@@ -520,7 +503,7 @@ struct LoanPieChartView: View {
                     Divider()
                         .padding(.vertical, 8)
                     
-                    Button("Get AI Financial Strategy") {
+                    Button("Get AI Payoff Plan") {
                         onAIStrategyTap()
                     }
                     .font(.subheadline)
@@ -549,142 +532,6 @@ struct LoanPieChartView: View {
     
     private func formatCurrency(_ amount: Double) -> String {
         return userDataManager.formatCurrency(amount)
-    }
-}
-
-struct AIStrategySection: View {
-    let strategy: String
-    let isLoading: Bool
-    
-    var body: some View {
-        VStack(spacing: 18) {
-            HStack {
-                Image(systemName: "brain.head.profile")
-                    .font(.title)
-                    .foregroundColor(.purple)
-                
-                Text("AI Financial Strategy")
-                    .font(.title2)
-                    .fontWeight(.semibold)
-                
-                Spacer()
-            }
-            
-            if isLoading {
-                VStack(spacing: 14) {
-                    ProgressView()
-                        .scaleEffect(1.3)
-                    
-                    Text("Analyzing your loan and generating personalized strategy...")
-                        .font(.body)
-                        .foregroundColor(.secondary)
-                        .multilineTextAlignment(.center)
-                }
-                .frame(height: 120)
-            } else {
-                ScrollView {
-                    Text(strategy)
-                        .font(.body)
-                        .lineSpacing(6)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                .frame(maxHeight: 300)
-            }
-        }
-        .padding(24)
-        .background(
-            RoundedRectangle(cornerRadius: 18)
-                .fill(.ultraThinMaterial)
-                .overlay(
-                    RoundedRectangle(cornerRadius: 18)
-                        .stroke(Color.purple.opacity(0.3), lineWidth: 1)
-                )
-                .shadow(radius: 8)
-        )
-    }
-}
-
-// AI Strategy Generator Function
-func generateLoanStrategy(for loan: LoanData, userDataManager: UserDataManager) -> String {
-    let progressPercentage = (loan.totalAmount - loan.remainingAmount) / loan.totalAmount * 100
-    let monthsRemaining = Calendar.current.dateComponents([.month], from: Date(), to: loan.endDate).month ?? 0
-    
-    var strategy = "📊 **Personalized Financial Strategy for \(loan.name)**\n\n"
-    
-    // Progress Analysis
-    if progressPercentage < 25 {
-        strategy += "🚀 **Early Stage Optimization:**\n"
-        strategy += "• You're \(Int(progressPercentage))% through your loan journey\n"
-        strategy += "• Consider making extra principal payments early to reduce total interest\n"
-        strategy += "• Even an extra \(userDataManager.formatCurrency(50)) monthly can save thousands\n\n"
-    } else if progressPercentage < 75 {
-        strategy += "⚡ **Mid-Journey Acceleration:**\n"
-        strategy += "• Great progress at \(Int(progressPercentage))% completion!\n"
-        strategy += "• Focus on consistent payments to maintain momentum\n"
-        strategy += "• Consider refinancing if rates have dropped significantly\n\n"
-    } else {
-        strategy += "🎯 **Final Sprint Strategy:**\n"
-        strategy += "• Excellent! You're \(Int(progressPercentage))% complete\n"
-        strategy += "• Consider paying off early to save on remaining interest\n"
-        strategy += "• Start planning for your next financial goals\n\n"
-    }
-    
-    // Interest Rate Analysis
-    if loan.interestRate > 7.0 {
-        strategy += "💡 **High Interest Alert:**\n"
-        strategy += "• Your \(String(format: "%.1f", loan.interestRate))% rate is above average\n"
-        strategy += "• Strongly consider refinancing or debt consolidation\n"
-        strategy += "• Prioritize this loan for extra payments\n\n"
-    } else if loan.interestRate < 4.0 {
-        strategy += "✅ **Great Rate Advantage:**\n"
-        strategy += "• Your \(String(format: "%.1f", loan.interestRate))% rate is excellent\n"
-        strategy += "• Consider investing extra funds instead of early payoff\n"
-        strategy += "• Maintain minimum payments and invest the difference\n\n"
-    }
-    
-    // Default Status
-    if loan.hasDefault {
-        strategy += "⚠️ **Default Recovery Plan:**\n"
-        strategy += "• Address default status immediately to avoid further penalties\n"
-        strategy += "• Contact lender to negotiate payment plan\n"
-        strategy += "• Consider debt counseling services\n"
-        strategy += "• Penalty amount: \(userDataManager.formatCurrency(loan.penaltyAmount))\n\n"
-    }
-    
-    // Time-based recommendations
-    if monthsRemaining > 0 {
-        strategy += "⏰ **Timeline Strategy:**\n"
-        strategy += "• \(monthsRemaining) months remaining on your loan\n"
-        if monthsRemaining < 12 {
-            strategy += "• Consider paying off early to save on interest\n"
-        } else if monthsRemaining > 60 {
-            strategy += "• Long timeline allows for strategic extra payments\n"
-        }
-        strategy += "• Set up automatic payments to never miss due dates\n\n"
-    }
-    
-    // Monthly payment optimization
-    strategy += "💰 **Payment Optimization:**\n"
-    strategy += "• Current monthly payment: \(userDataManager.formatCurrency(loan.monthlyPayment))\n"
-    strategy += "• Outstanding principal: \(userDataManager.formatCurrency(loan.outstandingPrincipal))\n"
-    strategy += "• Total interest paid so far: \(userDataManager.formatCurrency(loan.totalInterestPaid))\n\n"
-    
-    strategy += "🎯 **Next Steps:**\n"
-    strategy += "1. Review your budget for potential extra payments\n"
-    strategy += "2. Set up automatic payments for your due date (\(loan.dueDate)\(getOrdinalSuffix(loan.dueDate)))\n"
-    strategy += "3. Monitor interest rates for refinancing opportunities\n"
-    strategy += "4. Track your progress monthly using this app\n"
-    
-    return strategy
-}
-
-private func getOrdinalSuffix(_ number: Int) -> String {
-    switch number {
-    case 1, 21, 31: return "st"
-    case 2, 22: return "nd"
-    case 3, 23: return "rd"
-    default: return "th"
     }
 }
 

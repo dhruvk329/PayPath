@@ -208,7 +208,8 @@ class LoanReportGenerator: ObservableObject {
         
         // Loan Details
         let progress = ((loan.totalAmount - loan.remainingAmount) / loan.totalAmount) * 100
-        let monthsRemaining = Int(ceil(loan.remainingAmount / loan.monthlyPayment))
+        let payoff = PayoffSimulator.simulate(loans: [SimLoan(from: loan)], extraMonthly: 0, method: .minimumOnly)
+        let payoffText = payoff.months.map { "~\($0) months" } ?? "not reached at the current EMI"
         
         let loanDetailsText = """
         LOAN INFORMATION
@@ -219,9 +220,9 @@ class LoanReportGenerator: ObservableObject {
         Interest Rate: \(String(format: "%.1f", loan.interestRate))%
         Due Date: \(loan.dueDate)\(getOrdinalSuffix(loan.dueDate)) of each month
         Progress: \(String(format: "%.1f", progress))% complete
-        Estimated Payoff: ~\(monthsRemaining) months
+        Estimated Payoff: \(payoffText)
         
-        AI STRATEGIC ANALYSIS
+        PAYOFF ANALYSIS
         \(generateLoanStrategy(for: loan))
         """
         
@@ -556,7 +557,9 @@ class LoanReportGenerator: ObservableObject {
     // Fixed generateLoanStrategy function using string-based approach
     private func generateLoanStrategy(for loan: LoanData) -> String {
         let progress = ((loan.totalAmount - loan.remainingAmount) / loan.totalAmount) * 100
-        let monthsRemaining = Int(ceil(loan.remainingAmount / loan.monthlyPayment))
+        let simLoan = SimLoan(from: loan)
+        let baseline = PayoffSimulator.simulate(loans: [simLoan], extraMonthly: 0, method: .minimumOnly)
+        let withExtra = PayoffSimulator.simulate(loans: [simLoan], extraMonthly: 100, method: .avalanche)
         
         var strategy = ""
         
@@ -582,8 +585,14 @@ class LoanReportGenerator: ObservableObject {
         
         // Specific recommendations based on loan type using string comparison
         strategy += "SPECIFIC RECOMMENDATIONS:\n"
-        strategy += "• Estimated payoff in ~\(monthsRemaining) months with current payments\n"
-        strategy += "• Extra $100/month could save ~\(monthsRemaining/4) months\n"
+        if let months = baseline.months {
+            strategy += "• Estimated payoff in \(months) months with current payments (\(formatCurrency(baseline.totalInterest)) total interest)\n"
+        } else {
+            strategy += "• At the current EMI this loan does not get paid off. The EMI is lower than the monthly interest.\n"
+        }
+        if let base = baseline.months, let faster = withExtra.months {
+            strategy += "• Paying \(formatCurrency(100)) extra per month would finish \(base - faster) months sooner and save \(formatCurrency(max(0, baseline.totalInterest - withExtra.totalInterest))) in interest\n"
+        }
         strategy += "• Consider bi-weekly payments to reduce interest\n"
         
         // Use string-based comparison to avoid enum issues

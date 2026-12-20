@@ -10,6 +10,7 @@
 		EA2AD2E42E02A1A4007FD3C7 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = EA2AD2E32E02A1A4007FD3C7 /* FirebaseAuth */; };
 		EA2AD2E62E02A1A4007FD3C7 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = EA2AD2E52E02A1A4007FD3C7 /* FirebaseCore */; };
 		EA2AD2E82E02A1A4007FD3C7 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = EA2AD2E72E02A1A4007FD3C7 /* FirebaseFirestore */; };
+		EA2AD2EA2E02A1A4007FD3C7 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = EA2AD2E92E02A1A4007FD3C7 /* FirebaseAI */; };
 		EA2B429A2E02B22E00804659 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = EA2B42992E02B22E00804659 /* GoogleService-Info.plist */; };
 		EA4432602E2AE1C500BD09AB /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = EA44325F2E2AE1C500BD09AB /* RealityKitContent */; };
 /* End PBXBuildFile section */
@@ -107,6 +108,7 @@
 				EA2AD2E62E02A1A4007FD3C7 /* FirebaseCore in Frameworks */,
 				EA2AD2E42E02A1A4007FD3C7 /* FirebaseAuth in Frameworks */,
 				EA2AD2E82E02A1A4007FD3C7 /* FirebaseFirestore in Frameworks */,
+				EA2AD2EA2E02A1A4007FD3C7 /* FirebaseAI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -199,6 +201,7 @@
 				EA2AD2E32E02A1A4007FD3C7 /* FirebaseAuth */,
 				EA2AD2E52E02A1A4007FD3C7 /* FirebaseCore */,
 				EA2AD2E72E02A1A4007FD3C7 /* FirebaseFirestore */,
+				EA2AD2E92E02A1A4007FD3C7 /* FirebaseAI */,
 			);
 			productName = testing;
 			productReference = EA2AD2942E028FD8007FD3C7 /* testing.app */;
@@ -911,6 +914,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = EA2AD2E22E02A1A3007FD3C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseFirestore;
+		};
+		EA2AD2E92E02A1A4007FD3C7 /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA2AD2E22E02A1A3007FD3C7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
 		};
 		EA44325F2E2AE1C500BD09AB /* RealityKitContent */ = {
 			isa = XCSwiftPackageProductDependency;
